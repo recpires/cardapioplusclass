@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cardápio de Almoço | Colégio Adventista Santo André</title>
+    <link rel="icon" type="image/png" href="image_2.png">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <header class="main-header">
+        <div class="container">
+            <a href="index.html"> <img src="image_1.png" alt="Logo Colégio Adventista Santo André" class="header-logo">
+            </a>
+        </div>
+    </header>
+
+    <main class="main-content">
+        <div class="container">
+            
+            <div class="page-header">
+                <h1 class="page-title"><i class="fa-solid fa-utensils"></i> Cardápio de Almoço Plus Class</h1>
+                <p class="subtitle">Refeições balanceadas e saudáveis para a semana.</p>
+            </div>
+
+            <div class="menu-switcher">
+                <button class="switch-btn active" onclick="switchMenu(1)">Cardápio 1</button>
+                <button class="switch-btn" onclick="switchMenu(2)">Cardápio 2</button>
+            </div>
+
+            <div class="lunch-grid" id="lunch-grid">
+                </div>
+
+        </div>
+    </main>
+
+    <footer class="footer-note">
+        <p>* Cardápio sujeito a alterações.</p>
+    </footer>
+
+    <a href="https://wa.me/551144685800" class="whatsapp-btn" target="_blank" title="Fale conosco">
+        <i class="fa-brands fa-whatsapp"></i>
+    </a>
+
+    <script src="script.js"></script>
+</body>
+</html>
